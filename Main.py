@@ -6,7 +6,7 @@ WIDTH = 1280
 HEIGHT = 720
 FPS = 60
 
-game_state = "CAFE"
+game_state = "MENU"
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Midnight Cafe")
