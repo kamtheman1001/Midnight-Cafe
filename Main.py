@@ -8,11 +8,11 @@ FPS = 60
 
 game_state = "MENU"
 
+clock = pygame.time.Clock()
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Midnight Cafe")
+
 pygame.display.set_icon(pygame.image.load("assets/Icon.png"))
 
-clock = pygame.time.Clock()
 running = True
 
 grinder = pygame.Rect(100,200,150,250)
@@ -26,5 +26,5 @@ while running:
     pygame.draw.rect(screen, (100,100,100), grinder)
     pygame.display.flip()
     clock.tick(FPS)
-
+    pygame.display.set_caption("Midnight Cafe FPS: " + str(round(clock.get_fps())))
 pygame.quit()
